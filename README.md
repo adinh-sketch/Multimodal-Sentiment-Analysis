@@ -2,7 +2,9 @@
 # Multimodal-Sentiment-Analysis
 
 This project performs sentiment analysis on social media posts using multimodal learning by combining both images and text.
-The dataset used is MVSA-Multiple, which provides tweets paired with images and annotated sentiment labels.
+The dataset used is MVSA-Multiple, which provides tweets paired with images and annotated sentiment labels. Data link: https://mcrlab.net/research/mvsa-sentiment-analysis-on-multi-view-social-data/
+
+Demo: https://sentiment-fusion-hub.replit.app
 
 3 models were used:
 

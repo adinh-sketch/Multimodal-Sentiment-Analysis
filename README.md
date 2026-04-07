@@ -9,7 +9,9 @@ Demo: https://sentiment-fusion-hub.replit.app
 3 models were used:
 
 Text-Only Model (BERT)
+
 Image-Only Model (EfficientNetB3)
+
 Multimodal Fusion Model (BERT + EfficientNetB3)
 
 
